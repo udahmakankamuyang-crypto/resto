@@ -1,0 +1,18 @@
+# Secrets / local config
+config/config.php
+.env
+
+# Uploads (keep folder, ignore contents)
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Logs & cache
+storage/logs/*
+storage/cache/*
+!storage/logs/.gitkeep
+!storage/cache/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
